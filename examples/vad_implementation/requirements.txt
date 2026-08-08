@@ -1,5 +1,5 @@
 deepgram_sdk==3.4.0
 librosa==0.10.2.post1
-torch==2.5.1
+torch==2.13.0
 torchaudio==2.5.1
 pyaudio==0.2.14
